@@ -1,12 +1,16 @@
-# Ahmed Zubair Rao
+# Hi, I'm Ahmed Zubair Rao
 
-**Computer Engineering · UET Taxila — Full-Stack Developer — Multan, Pakistan**
+**Computer Engineering Student · Full-Stack Developer · Builder**
+
+Learning by building real systems — from multi-model AI platforms to engineering tools — while I study at UET Taxila.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Zubair%20Rao-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-zubair-rao-4a5663300/)
 [![Email](https://img.shields.io/badge/Email-raoa87442%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:raoa87442@gmail.com)
 [![Website](https://img.shields.io/badge/TNR%20AgentOS-Live-000000?logo=vercel&logoColor=white)](https://sow-chi.vercel.app)
 
-I build real-world web apps and systems — from multi-model AI platforms to CRMs and engineering tools — with a focus on clean architecture, security, and shipping.
+## Why I build
+
+I learn engineering by doing it. Every project starts as something I want to understand — and ends as something real that people can use. Right now that means TNR AgentOS and Chembase, built alongside my degree at UET Taxila.
 
 ## Now
 
