@@ -12,11 +12,6 @@ Learning by building real systems — from multi-model AI platforms to engineeri
 
 I learn engineering by doing it. Every project starts as something I want to understand — and ends as something real that people can use. Right now that means TNR AgentOS and Chembase, built alongside my degree at UET Taxila.
 
-## Now
-
-- **TNR AgentOS (SOW)** — a multi-model AI operating system: chat, workflows, and AI providers in one place. Next.js + Supabase. Live at [sow-chi.vercel.app](https://sow-chi.vercel.app)
-- **Chembase** — a web app for Chemical Engineering, with basic and industry-level tools
-
 ## Featured Projects
 
 | Project | What it is | Stack |
