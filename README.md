@@ -17,12 +17,11 @@ I build real-world web apps and systems — from multi-model AI platforms to CRM
 
 | Project | What it is | Stack |
 |---|---|---|
-| [TNR AgentOS](https://sow-chi.vercel.app) | Multi-model AI web app — chat, workflows, provider sync | Next.js, Supabase, TypeScript |
-| [UNMAPPED](https://github.com/raz786786/UNMAPPED) | AI-powered global talent infrastructure — portable skill profiles, automation-risk assessment, and market matching with Gemini AI + ESCO taxonomy | React, FastAPI, Gemini AI, Supabase |
-| [NexaCRM](https://github.com/raz786786/NexaCRM) | Mobile-first CRM for real estate teams — leads, properties, WhatsApp sharing, GPS attendance, AI captions | Next.js 15, Supabase, Twilio, OpenAI |
 | [Chembase](https://github.com/raz786786/Chembase) | Web app for Chemical Engineering | TypeScript |
 | [System-Vital](https://github.com/raz786786/System-Vital) | Python app for Windows monitoring and diagnosis | Python |
-| [E-Book Management System](https://github.com/raz786786/E-Book-Management-System) | Java web project for managing e-books | Java |
+| [TNR AgentOS](https://sow-chi.vercel.app) | Multi-model AI web app — chat, workflows, provider sync | Next.js, Supabase, TypeScript |
+| [UNMAPPED](https://github.com/raz786786/UNMAPPED) | AI-powered global talent infrastructure — portable skill profiles, automation-risk assessment, and market matching with Gemini AI + ESCO taxonomy | React, FastAPI, Gemini AI, Supabase |
+| [Youtube Extension](https://github.com/raz786786/Youtube-Extension) | Chrome extension to watch YouTube with friends and chat in real-time | TypeScript |
 
 ## Stack
 
